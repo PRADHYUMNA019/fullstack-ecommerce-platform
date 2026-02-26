@@ -409,9 +409,9 @@ Through building this project, the following skills were developed and demonstra
 
 | Channel | Details |
 |---------|---------|
-| **Author** | Your Name |
-| **Email** | your.email@example.com |
-| **GitHub** | [@your-username](https://github.com/your-username) |
+| **Author** | Pradhyumna |
+| **Email** | p650294@gmail.com|
+| **GitHub** | [@your-username](https://github.com/PRADHYUMNA019) |
 
 ---
 
@@ -420,5 +420,5 @@ Through building this project, the following skills were developed and demonstra
 </p>
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/your-username">Your Name</a>
+  Made with ❤️ by <a href="https://github.com/your-username">Pradhyumna</a>
 </p>
